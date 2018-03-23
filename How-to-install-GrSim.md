@@ -1,0 +1,1 @@
+Go to the [project's git repository](https://github.com/RoboCup-SSL/grSim/blob/master/INSTALL.md)
