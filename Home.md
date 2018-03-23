@@ -1,4 +1,4 @@
-Welcome to the StrategyIA wiki!
+Welcome to the StrategyAI wiki!
 
 To be able to work efficiently with this framework, [grSim](https://github.com/RoboCup-SSL/grSim) and [UI-Debug](https://github.com/RoboCupULaval/UI-Debug) are required. Follow the instruction in their respective git-hub directories for the installation.
 
